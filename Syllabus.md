@@ -56,6 +56,7 @@ In this class, we will follow a relatively strict critique structure.
 
 ### COURSE SCHEDULE
 NOTE: Under each date are listed the assignments due on that day. Click on the date for more details.
+NOTE 2: You never need to spend more than a total of four hours per week on homework for this class. 
 
 AUG 25 <br>
 Introductions
@@ -64,10 +65,10 @@ SEPT 1<br>
 Lecture: Binary
 In-class assignment: Binary poems
 
-[SEPT 8](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Feb-10)<br>
+SEPT 8<br>
 Lecture: History of Computation<br>
-Mini-project: Website 1 (HTML/CSS)<br>
-Examples: [Earlier web art] “Mouchette” by Martine Neddam (1996) (CONTENT WARNING: suicide; please feel free to skip if this is a trigger for you); “My Boyfriend Came Back from the War” by Olia Lialina (1996); “Shop Mandiberg” by Micheal Mandiberg (2001); "Domestic Tension" by Wafaa Bilal (2007); and "GeoGoo" by JODI (2008)<br>
+Mini-project: Website 1 (HTML/CSS) (using [this tutorial](https://theo.land/tutorial/one.html) )<br>
+Examples: [Earlier web art] “[Mouchette](http://mouchette.org/)” by Martine Neddam (1996) (CONTENT WARNING: suicide; please feel free to skip if this is a trigger for you); “[My Boyfriend Came Back from the War](http://www.teleportacia.org/war/)” by Olia Lialina (1996); “[Shop Mandiberg](https://www.mandiberg.com/shop-mandiberg/)” by Micheal Mandiberg (2001); "[Domestic Tension](https://wafaabilal.com/domestic-tension/)" by Wafaa Bilal (2007); and "[GeoGoo](https://geogoo.net/)" by JODI (2008).
 > Suggested Reading: pp 3-11 and 32 - 38 from Sadie Plant’s Zeros and Ones 
 
 SEPT 15<br>
@@ -114,7 +115,7 @@ interview with Rindon Johnson **
 
 [NOV 10](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-April-14) <br>
 In-class: Museum field trip<br>
-Outside of class: Work on your finals 
+Outside of class: Work on your finals <br>
 Reading: Three works of interactive/computational art that are inspiring to you
 
 [NOV 17](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-April-28-(museum)) <br>
