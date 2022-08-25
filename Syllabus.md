@@ -1,7 +1,7 @@
-* * * * * * * # INTRODUCTION TO (DIGITAL) INTERACTIVE ART
+* * * * * * * # INTRODUCTION TO (COMPUTATIONAL) INTERACTIVE ART
 * * * * * * * # CUNY BROOKLYN COLLEGE
 * * * * * * * # ARTD.2561
-* * * * * * * # SPRING 2022
+* * * * * * * # FALL 2022
 * * * * * * * # THURS 9:30AM - 1:10PM
 * * * * * * * # ONLINE
 
@@ -57,10 +57,10 @@ In this class, we will follow a relatively strict critique structure.
 ### COURSE SCHEDULE
 NOTE: Under each date are listed the assignments due on that day. Click on the date for more details.
 
-FEB 3 <br>
+AUG 25 <br>
 Introductions
 
-[FEB 10](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Feb-10)<br>
+[SEPT 1](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Feb-10)<br>
 Lecture: History of Computation/Binary<br>
 Mini-project: Website 1 (HTML/CSS)<br>
 Examples: [Earlier web art] “Mouchette” by Martine Neddam (1996) (CONTENT WARNING: suicide; please feel free to skip if this is a trigger for you); “My Boyfriend Came Back from the War” by Olia Lialina (1996); “Shop Mandiberg” by Micheal Mandiberg (2001); "Domestic Tension" by Wafaa Bilal (2007); and "GeoGoo" by JODI (2008)<br>
