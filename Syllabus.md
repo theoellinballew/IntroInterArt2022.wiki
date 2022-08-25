@@ -101,19 +101,18 @@ Lecture: Cohabitating with AI 2: Robots’ Rights<br>
 Mini-project: AI Collaboration 2 (Conversation with a bot)<br>
 Examples: [Interactive Installations] Moreshin Allayari, Lynne Hershman Leeson, Secret Garden by Stephanie Dinkins
 
-[OCT 27](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Mar-24) <br>
-Lecture: Is a Game a Work of Art?<br>
+[OCT 27](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Mar-24) Is a Game a Work of Art?<br>
 Mini-project: Microgame (Unity)<br>
 Examples: [Online video games - everyone on their own]<br>
 
-[NOV 3](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-April-7) <br>
+[NOV 3](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-April-7) <br> VR and AR
 Mini-project: Three ideas for your final <br>
 Reading: [AR/VR] “Domestika” by Jacolby Satterwhite, “Man Mask” by Rachel Rossin, and "The Eternal Wave AR: Li Nova" by Cao Fei. 
 	Suggested readings: “On navigating the tension between physical and digital realms”
 interview with Rindon Johnson ** 
 [](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Mar-31) <br>
 
-[NOV 10](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-April-14) <br>
+[NOV 10](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-April-14) <br> Interactive computational art IRL
 In-class: Museum field trip<br>
 Outside of class: Work on your finals <br>
 Reading: Three works of interactive/computational art that are inspiring to you
