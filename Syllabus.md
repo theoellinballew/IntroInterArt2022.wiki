@@ -62,11 +62,11 @@ AUG 25 <br>
 Introductions
 
 SEPT 1<br>
-Lecture: Binary
+Lecture: History of Computation Pt.1 <br>
 In-class assignment: Binary poems
 
 SEPT 8<br>
-Lecture: History of Computation<br>
+Lecture: History of Computation Pt. 2<br>
 Mini-project: Website 1 (HTML/CSS) (using [this tutorial](https://theo.land/tutorial/one.html) )<br>
 Examples: [Earlier web art] “[Mouchette](http://mouchette.org/)” by Martine Neddam (1996) (CONTENT WARNING: suicide; please feel free to skip if this is a trigger for you); “[My Boyfriend Came Back from the War](http://www.teleportacia.org/war/)” by Olia Lialina (1996); “[Shop Mandiberg](https://www.mandiberg.com/shop-mandiberg/)” by Micheal Mandiberg (2001); "[Domestic Tension](https://wafaabilal.com/domestic-tension/)" by Wafaa Bilal (2007); and "[GeoGoo](https://geogoo.net/)" by JODI (2008).
 > Suggested Reading: pp 3-11 and 32 - 38 from Sadie Plant’s Zeros and Ones 
@@ -101,24 +101,27 @@ Lecture: Cohabitating with AI 2: Robots’ Rights<br>
 Mini-project: AI Collaboration 2 (Conversation with a bot)<br>
 Examples: [Interactive Installations] Moreshin Allayari, Lynne Hershman Leeson, Secret Garden by Stephanie Dinkins
 
-[OCT 27](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Mar-24) Is a Game a Work of Art?<br>
+[OCT 27](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Mar-24) <br>
+Lecture: Is a Game a Work of Art?<br>
 Mini-project: Microgame (Unity)<br>
 Examples: [Online video games - everyone on their own]<br>
 
-[NOV 3](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-April-7) <br> VR and AR
+[NOV 3](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-April-7) <br> 
+Lecture: Living with VR and AR
 Mini-project: Three ideas for your final <br>
 Reading: [AR/VR] “Domestika” by Jacolby Satterwhite, “Man Mask” by Rachel Rossin, and "The Eternal Wave AR: Li Nova" by Cao Fei. 
 	Suggested readings: “On navigating the tension between physical and digital realms”
 interview with Rindon Johnson ** 
 [](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Mar-31) <br>
 
-[NOV 10](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-April-14) <br> Interactive computational art IRL
+[NOV 10](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-April-14) <br> 
+Lecture: Interactive computational art IRL<br>
 In-class: Museum field trip<br>
-Outside of class: Work on your finals <br>
-Reading: Three works of interactive/computational art that are inspiring to you
+Outside of class: Work on your finals
 
 [NOV 17](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-April-28-(museum)) <br>
-Progress report on finals 
+Progress report on finals <br>
+Reading: Three works of interactive/computational art that are inspiring to you
 
 [NOV 24] NO CLASS
 
