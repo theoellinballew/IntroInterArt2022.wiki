@@ -83,30 +83,30 @@ Mini-project: AI Collaboration 1 (ArtBreeder)<br>
 Examples: [AI Collaboration - less language] "Conversations with Bina48" by Stephanie Dinkins and "LAUREN" by Lauren McCarthy
 > Suggested readings: “Poor Meme, Rich Meme” by Aria Dean and Chapter 4 (pp. 59-80) of A People’s Guide to Artificial Intelligence by Mimi Onuoha and Mother Cyborg. Additional/optional: pp. 79 - 99 "Orienting Orientalism, or How to Map Cyberspace" by Wendy Hui Kyong Chun. 
 
-[SEPT 29] NO CLASS - Classes follow Monday schedule. 
+SEPT 29 NO CLASS - Classes follow Monday schedule. 
 
-[OCT 6](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-March-3)<br>
+OCT 6<br>
 Lecture: Who Runs the Internet?<br>
-Mini-project: 3 apps (Processing)<br>
+Mini-project: 3 apps (p5.js)<br>
 Examples: [AI Collaboration - more language] "Our Arrival" by Allison Parrish and "Travesty Generatory" by Lilian-Yvonne Bertram<br>
 
-[OCT 13](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Mar-10)<br>
+OCT 13<br>
 Lecture: What Does It Mean When We Interact with Art?<br>
 Mini-project: Remix code (Processing) <br>
 Examples: [Interactive Art-Activism] “[Digital Resistance and Monkey-Wrenching](https://pioneerworks.org/broadcast/grayson-earle-digital-disruption/)” video and text by Grayson Earle + “[Afro Cyber Resistance](https://vimeo.com/114353901)” video by Tabita Rezaire<br>
 Suggested readings: “The Authoritarian Trade-Off” by Jathan Sadowski and Tung Hui-Hu
 
-[OCT 20](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Mar-17) <br>
+OCT 20 <br>
 Lecture: Cohabitating with AI 2: Robots’ Rights<br>
 Mini-project: AI Collaboration 2 (Conversation with a bot)<br>
 Examples: [Interactive Installations] Moreshin Allayari, Lynne Hershman Leeson, Secret Garden by Stephanie Dinkins
 
-[OCT 27](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Mar-24) <br>
+OCT 27 <br>
 Lecture: Is a Game a Work of Art?<br>
 Mini-project: Microgame (Unity)<br>
 Examples: [Online video games - everyone on their own]<br>
 
-[NOV 3](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-April-7) <br> 
+NOV 3 <br> 
 Lecture: Living with VR and AR
 Mini-project: Three ideas for your final <br>
 Reading: [AR/VR] “Domestika” by Jacolby Satterwhite, “Man Mask” by Rachel Rossin, and "The Eternal Wave AR: Li Nova" by Cao Fei. 
@@ -114,18 +114,18 @@ Reading: [AR/VR] “Domestika” by Jacolby Satterwhite, “Man Mask” by Rache
 interview with Rindon Johnson ** 
 [](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Mar-31) <br>
 
-[NOV 10](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-April-14) <br> 
+NOV 10 <br> 
 Lecture: Interactive computational art IRL<br>
 In-class: Museum field trip<br>
 Outside of class: Work on your finals
 
-[NOV 17](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-April-28-(museum)) <br>
+NOV 17 <br>
 Progress report on finals <br>
 Reading: Three works of interactive/computational art that are inspiring to you
 
-[NOV 24] NO CLASS
+NOV 24 NO CLASS
 
-[DEC 1/DEC 8 FINAL CRITIQUES](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Final-Critiques)
+DEC 1/DEC 8 FINAL CRITIQUES
 
 DEC 15 [CELEBRATION] 
 
