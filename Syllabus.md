@@ -60,12 +60,12 @@ NOTE: Under each date are listed the assignments due on that day. Click on the d
 AUG 25 <br>
 Introductions
 
-SEPT 1
-Introductions cont.
+SEPT 1<br>
+Lecture: Binary
 In-class assignment: Binary poems
 
 [SEPT 8](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Feb-10)<br>
-Lecture: History of Computation/Binary<br>
+Lecture: History of Computation<br>
 Mini-project: Website 1 (HTML/CSS)<br>
 Examples: [Earlier web art] “Mouchette” by Martine Neddam (1996) (CONTENT WARNING: suicide; please feel free to skip if this is a trigger for you); “My Boyfriend Came Back from the War” by Olia Lialina (1996); “Shop Mandiberg” by Micheal Mandiberg (2001); "Domestic Tension" by Wafaa Bilal (2007); and "GeoGoo" by JODI (2008)<br>
 > Suggested Reading: pp 3-11 and 32 - 38 from Sadie Plant’s Zeros and Ones 
@@ -104,20 +104,21 @@ Examples: [Interactive Installations] Moreshin Allayari, Lynne Hershman Leeson, 
 Lecture: Is a Game a Work of Art?<br>
 Mini-project: Microgame (Unity)<br>
 Examples: [Online video games - everyone on their own]<br>
+
+[NOV 3](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-April-7) <br>
+Mini-project: Three ideas for your final <br>
 Reading: [AR/VR] “Domestika” by Jacolby Satterwhite, “Man Mask” by Rachel Rossin, and "The Eternal Wave AR: Li Nova" by Cao Fei. 
 	Suggested readings: “On navigating the tension between physical and digital realms”
 interview with Rindon Johnson ** 
 [](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Mar-31) <br>
 
-[NOV 3](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-April-7) <br>
-Mini-project: Three ideas for your final <br>
+[NOV 10](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-April-14) <br>
+In-class: Museum field trip<br>
+Outside of class: Work on your finals 
 Reading: Three works of interactive/computational art that are inspiring to you
 
-[NOV 10](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-April-14) <br>
-Mini-project: Progress on your final <br>
-
 [NOV 17](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-April-28-(museum)) <br>
-Mini-project: Museum field trip<br>
+Progress report on finals 
 
 [NOV 24] NO CLASS
 
