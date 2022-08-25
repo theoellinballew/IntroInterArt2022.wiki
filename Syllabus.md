@@ -60,53 +60,54 @@ NOTE: Under each date are listed the assignments due on that day. Click on the d
 AUG 25 <br>
 Introductions
 
-[SEPT 1](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Feb-10)<br>
+SEPT 1
+Introductions cont.
+In-class assignment: Binary poems
+
+[SEPT 8](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Feb-10)<br>
 Lecture: History of Computation/Binary<br>
 Mini-project: Website 1 (HTML/CSS)<br>
 Examples: [Earlier web art] “Mouchette” by Martine Neddam (1996) (CONTENT WARNING: suicide; please feel free to skip if this is a trigger for you); “My Boyfriend Came Back from the War” by Olia Lialina (1996); “Shop Mandiberg” by Micheal Mandiberg (2001); "Domestic Tension" by Wafaa Bilal (2007); and "GeoGoo" by JODI (2008)<br>
 > Suggested Reading: pp 3-11 and 32 - 38 from Sadie Plant’s Zeros and Ones 
 
-SEPT 8<br>
+SEPT 15<br>
 Lecture: Growing up Online, Web Art Growing Up<br>
 Mini-project: Website 2 (HTML/CSS) (using [this tutorial](https://theo.land/tutorial/two.html) )<br>
 Examples: [Later web art] “[Words of Guerrero](https://oral.pub/WordsofGuerrero/)” by Pablo Somonte Ruano (2018); "[The Poem that Crossed the Atlantic](http://winnipeg.mariamencia.com/poem/)" by María Mencía (2019); “[ThingThingThing](https://www.zzyw.org/thingthingthing/)” by zzyw (2019); “[i have too much to hide](https://www.canopycanopycanopy.com/contents/i-have-too-much-to-hide)” by Benjamin Krusling (2021)<br>
 > Suggested reading: “Elsewhere, After the Flood: Glitch Feminism and the Genesis of a Glitch Body Politic” by Legacy Russell; “The I in Internet” by Jia Tolentino; “Digital Resistance and Monkey-Wrenching” video and text by Grayson Earle; “Afro Cyber Resistance” video by Tabita Rezaire
 
-[SEPT 15](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Feb-24) <br>
+[SEPT 22](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Feb-24) <br>
 Lecture: Cohabitating with AI 1: Algorithm Bias<br>
 Mini-project: AI Collaboration 1 (ArtBreeder)<br>
 Examples: [AI Collaboration - less language] "Conversations with Bina48" by Stephanie Dinkins and "LAUREN" by Lauren McCarthy
 > Suggested readings: “Poor Meme, Rich Meme” by Aria Dean and Chapter 4 (pp. 59-80) of A People’s Guide to Artificial Intelligence by Mimi Onuoha and Mother Cyborg. Additional/optional: pp. 79 - 99 "Orienting Orientalism, or How to Map Cyberspace" by Wendy Hui Kyong Chun. 
 
-[SEPT 22](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-March-3)<br>
+[SEPT 29] NO CLASS - Classes follow Monday schedule. 
+
+[OCT 6](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-March-3)<br>
 Lecture: Who Runs the Internet?<br>
 Mini-project: 3 apps (Processing)<br>
 Examples: [AI Collaboration - more language] "Our Arrival" by Allison Parrish and "Travesty Generatory" by Lilian-Yvonne Bertram<br>
 
-[SEPT 29] NO CLASS - Classes follow Monday schedule. 
-
-[OCT 6](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Mar-10)<br>
+[OCT 13](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Mar-10)<br>
 Lecture: What Does It Mean When We Interact with Art?<br>
 Mini-project: Remix code (Processing) <br>
 Examples: [Interactive Art-Activism] “[Digital Resistance and Monkey-Wrenching](https://pioneerworks.org/broadcast/grayson-earle-digital-disruption/)” video and text by Grayson Earle + “[Afro Cyber Resistance](https://vimeo.com/114353901)” video by Tabita Rezaire<br>
 Suggested readings: “The Authoritarian Trade-Off” by Jathan Sadowski and Tung Hui-Hu
 
-[OCT 13](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Mar-17) <br>
+[OCT 20](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Mar-17) <br>
 Lecture: Cohabitating with AI 2: Robots’ Rights<br>
 Mini-project: AI Collaboration 2 (Conversation with a bot)<br>
 Examples: [Interactive Installations] Moreshin Allayari, Lynne Hershman Leeson, Secret Garden by Stephanie Dinkins
 
-[OCT 20](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Mar-24) <br>
+[OCT 27](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Mar-24) <br>
 Lecture: Is a Game a Work of Art?<br>
-Mini-project: Microgame 1 (Unity)<br>
+Mini-project: Microgame (Unity)<br>
 Examples: [Online video games - everyone on their own]<br>
+Reading: [AR/VR] “Domestika” by Jacolby Satterwhite, “Man Mask” by Rachel Rossin, and "The Eternal Wave AR: Li Nova" by Cao Fei. 
 	Suggested readings: “On navigating the tension between physical and digital realms”
 interview with Rindon Johnson ** 
-
-[OCT 27](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Mar-31) <br>
-Lecture: What is VR and What Will It Be?<br>
-Mini-project: Microgame 2 (Unity) <br>
-Reading: [AR/VR] “Domestika” by Jacolby Satterwhite, “Man Mask” by Rachel Rossin, and "The Eternal Wave AR: Li Nova" by Cao Fei. 
+[](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Mar-31) <br>
 
 [NOV 3](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-April-7) <br>
 Mini-project: Three ideas for your final <br>
