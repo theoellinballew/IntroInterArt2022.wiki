@@ -133,7 +133,9 @@ DEC 15 [CELEBRATION]
 We acknowledge that the land on which we gather (or on which our institution is built and has amassed power) is the rightful territory of the Lenape people. If we are not indigenous, we are accountable to the Lenape people as beneficiaries of the violence that makes it possible for us to be here. 
 
 ### CLASS AGREEMENT
-In this class, we agree to name/own our mistakes, while presuming good intent. If something in class makes you uncomfortable, please speak up or contact me; I am responsible for your comfort and safety while participating in this class, and will work with you on the issue as a top priority. If you have a disability and may require accommodations, please discuss this with me during the first week of class so I can make the course as seamless as possible for you. 
+In this class, we agree to name/own our mistakes, while presuming good intent. If something in class makes you uncomfortable, please speak up or contact me; I am responsible for your comfort and safety while participating in this class, and will work with you on the issue as a top priority. If you may require special accommodations for any reasons (including disability, religion, family duties, etc.), please discuss this with me during the first week of class; telling me early will help me do all I can to make the course as seamless as possible for you. Please also let me know as soon as possible if you will need to have your camera off at any point in the class. 
+
+Please feel free to stim, stretch, knit, doodle, move around, change seats, or do what feels right to your bodymind in this class. 
 
 When bringing content into this class, please include trigger warnings for any of the following: death/illness/injury, violence/abuse of any kind, sex or sexualized imagery, eating disorders/self-harm/suicide, pregnancy/miscarriage, mental illness, or discriminatory/hateful language (this last should be avoided altogether unless you have a very good reason that you are ready to defend.) Ideally, you will be specific in your trigger warning. You may always excuse yourself in response to a trigger warning, no questions asked.  
 
