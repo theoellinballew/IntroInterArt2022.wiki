@@ -67,6 +67,7 @@ In-class assignment: Binary poems
 
 SEPT 8<br>
 Lecture: History of Computation Pt. 2<br>
+**fill out [(poll)[https://docs.google.com/forms/d/e/1FAIpQLScZK70DH310yQ6nrva43u8npkbDF1Q9ZkRh5oJ90oPmuIAZ3Q/viewform?usp=sf_link]
 Mini-project: Website 1 (HTML/CSS) (using [this tutorial](https://theo.land/tutorial/one.html) )<br>
 Examples: [Earlier web art] “[Mouchette](http://mouchette.org/)” by Martine Neddam (1996) (CONTENT WARNING: suicide; please feel free to skip if this is a trigger for you); “[My Boyfriend Came Back from the War](http://www.teleportacia.org/war/)” by Olia Lialina (1996); “[Shop Mandiberg](https://www.mandiberg.com/shop-mandiberg/)” by Micheal Mandiberg (2001); "[Domestic Tension](https://wafaabilal.com/domestic-tension/)" by Wafaa Bilal (2007); and "[GeoGoo](https://geogoo.net/)" by JODI (2008).
 > Suggested Reading: pp 3-11 and 32 - 38 from Sadie Plant’s Zeros and Ones 
