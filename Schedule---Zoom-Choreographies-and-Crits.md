@@ -1,11 +1,11 @@
 Crits: <br>
 Sept 15 [Website 2]:                  Samra, Wendoly, Wilson, Orchid <br>
-Sept 22 [Visual AI collaboration]:    Liam, Adrian, Elijah, Janaiya<br>
+Sept 22 [Visual AI collaboration]:    Liam, Adrian, Fabian, Nicholas<br>
 Oct 6 [3 apps in p5.js]:              Matthew, Wendoly, Samra, Wilson<br>
-Oct 13 [3 apps in p5.js (remixing)]:  Zamari, Qing, Elijah, Nicholas<br>
+Oct 13 [3 apps in p5.js (remixing)]:  Zamari, Qing, Elijah, Janaiya<br>
 Oct 20 [Poetic AI collaboration]:     Zamari, Nico, Orchid, Fabian<br>
 Oct 27 [Microgame in Unity]:          Matthew, Nicholas, Adrian, Janaiya<br>
-Nov 3 [DIY electronics]:              Nico, Liam, Qing, Fabian<br>
+Nov 3 [DIY electronics]:              Nico, Liam, Qing, Elijah<br>
 
 NOTE: Everyone will present all mini-projects in the flash presentations; however, we will only discuss the projects of the people above. 
 
