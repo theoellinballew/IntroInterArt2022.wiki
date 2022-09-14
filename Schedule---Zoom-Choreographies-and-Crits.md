@@ -7,6 +7,8 @@ Oct 20 [Poetic AI collaboration]:     Zamari, Nico, Orchid, Fabian<br>
 Oct 27 [Microgame in Unity]:          Matthew, Nicholas, Adrian, Janaiya<br>
 Nov 3 [DIY electronics]:              Nico, Liam, Qing, Fabian<br>
 
+NOTE: Everyone will present all mini-projects in the flash presentations; however, we will only discuss the projects of the people above. 
+
 Zoom choreography: <br>
 Sept 15: Zamari<br>
 Sept 22: Elijah, Janaiya<br>
