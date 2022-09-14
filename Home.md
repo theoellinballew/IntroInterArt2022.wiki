@@ -80,7 +80,7 @@ Examples: [Later web art] “[Words of Guerrero](https://oral.pub/WordsofGuerrer
 
 [SEPT 22](https://github.com/theoellinballew/IntroInterArt2022/wiki/Collaborating-with-AI-1) <br>
 Lecture: Cohabitating with AI 1: Algorithm Bias<br>
-Mini-project: AI Collaboration 1 (ArtBreeder)<br>
+Mini-project: Visual AI Collaboration (Dalle)<br>
 Examples: [AI Collaboration - less language] "Conversations with Bina48" by Stephanie Dinkins and "LAUREN" by Lauren McCarthy
 > Suggested readings: “Poor Meme, Rich Meme” by Aria Dean and Chapter 4 (pp. 59-80) of A People’s Guide to Artificial Intelligence by Mimi Onuoha and Mother Cyborg. Additional/optional: pp. 79 - 99 "Orienting Orientalism, or How to Map Cyberspace" by Wendy Hui Kyong Chun. 
 
@@ -88,18 +88,18 @@ SEPT 29 NO CLASS - Classes follow Monday schedule.
 
 OCT 6<br>
 Lecture: Who Runs the Internet?<br>
-Mini-project: 3 apps (p5.js)<br>
+Mini-project: 3 apps in p5.js<br>
 Examples: [AI Collaboration - more language] "Our Arrival" by Allison Parrish and "Travesty Generatory" by Lilian-Yvonne Bertram<br>
 
 OCT 13<br>
 Lecture: What Does It Mean When We Interact with Art?<br>
-Mini-project: Remix code (Processing) <br>
+Mini-project: 3 apps in p5.js (remixing) <br>
 Examples: [Interactive Art-Activism] “[Digital Resistance and Monkey-Wrenching](https://pioneerworks.org/broadcast/grayson-earle-digital-disruption/)” video and text by Grayson Earle + “[Afro Cyber Resistance](https://vimeo.com/114353901)” video by Tabita Rezaire<br>
 Suggested readings: “The Authoritarian Trade-Off” by Jathan Sadowski and Tung Hui-Hu
 
 OCT 20 <br>
 Lecture: Cohabitating with AI 2: Robots’ Rights<br>
-Mini-project: AI Collaboration 2 (Conversation with a bot)<br>
+Mini-project: Poetic AI Collaboration (Conversation with a bot)<br>
 Examples: [Interactive Installations] Moreshin Allayari, Lynne Hershman Leeson, Secret Garden by Stephanie Dinkins
 
 OCT 27 <br>
@@ -109,7 +109,7 @@ Examples: [Online video games - everyone on their own]<br>
 
 NOV 3 <br> 
 Lecture: Living with VR and AR
-Mini-project: Three ideas for your final <br>
+Mini-project: Microgame 2 OR DIY electronics <br>
 Reading: [AR/VR] “Domestika” by Jacolby Satterwhite, “Man Mask” by Rachel Rossin, and "The Eternal Wave AR: Li Nova" by Cao Fei. 
 	Suggested readings: “On navigating the tension between physical and digital realms”
 interview with Rindon Johnson ** 
