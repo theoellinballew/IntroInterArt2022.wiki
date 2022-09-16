@@ -1,4 +1,4 @@
-1. Make some AI collaboration images using GANs. To do this, sign up on [ArtBreeder.com](https://www.artbreeder.com/); click "Create" in the top-right corner; click "General"; click "Compose"; and play! 
+1. Make some AI collaboration images using GANs. To do this, make an account on [ArtBreeder.com](https://www.artbreeder.com/); click the dots and select "Leave Beta"; click "Create" in the top-right corner; click "General"; click "Compose"; and play! NOTE: Please feel free to play with other areas of ArtBreeder.com too. 
 
 1. Make some AI collaboration images using DALLE. To do this, write any text into the box [here](https://www.craiyon.com/). 
 
