@@ -1,6 +1,6 @@
 Crits: <br>
-Sept 15 [Website 2]:                  Samra, Wendoly, Wilson, Orchid <br>
-Sept 22 [Visual AI collaboration]:    Liam, Adrian, Fabian, Nicholas<br>
+Sept 15 [Website 2]:                  Samra, Wilson, Adrian <br>
+Sept 22 [Visual AI collaboration]:    Liam, Wendoly, Fabian, Nicholas, Orchid<br>
 Oct 6 [3 apps in p5.js]:              Matthew, Wendoly, Samra, Wilson<br>
 Oct 13 [3 apps in p5.js (remixing)]:  Zamari, Qing, Elijah, Janaiya<br>
 Oct 20 [Poetic AI collaboration]:     Zamari, Nico, Orchid, Fabian<br>
