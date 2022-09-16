@@ -1,4 +1,4 @@
-NOTE: Please make sure to do the "readings" (step 4) before class -- we will no longer take any class time to view these!
+NOTE: Please make sure to do the "readings" (step 4) before class -- we will no longer take any class time to review materials!
 
 1. Make some AI collaboration images using GANs. To do this, make an account on [ArtBreeder.com](https://www.artbreeder.com/); click the dots and select "Leave Beta"; click "Create" in the top-right corner; click "General"; click "Compose"; and play! NOTE: Please feel free to play with other areas of ArtBreeder.com too. 
 
