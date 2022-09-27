@@ -86,7 +86,7 @@ Examples: [AI Collaboration - less language] "Conversations with Bina48" by Step
 
 SEPT 29 NO CLASS - Classes follow Monday schedule. 
 
-OCT 6<br>
+[OCT 6](https://github.com/theoellinballew/IntroInterArt2022/wiki/p5-Sketches)<br>
 Lecture: Who Runs the Internet?<br>
 Mini-project: 3 apps in p5.js<br>
 Examples: [AI Collaboration - more language] "Our Arrival" by Allison Parrish and "Travesty Generatory" by Lilian-Yvonne Bertram<br>
