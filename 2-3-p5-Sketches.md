@@ -1,4 +1,4 @@
-### Mini-project: 2-3 apps (p5.js)
+### Mini-project: 2-3 p5 Sketches(p5.js)
 1. Make an account by clicking "Sign Up" in the top right corner of [this page](https://editor.p5js.org/). 
 1. Go through [this tutorial](https://p5js.org/get-started/) to get a sense of how p5 works. You may stop the tutorial when you see "Setting up p5.js with an editor on your own computer," unless you would like to run p5 on your personal computer. 
 2. Now, I want you to go slightly rogue. One of the best ways to learn code -- whether it's Processing, HTML/CSS, or anything else -- is by copy-and-pasting executable code into your own project and altering that code considerably. Start by choosing one of [these examples](https://p5js.org/examples/). All examples have the code that made them underneath them. Copy the code from an example you especially like into a [p5 web editor](https://editor.p5js.org/) tab or window in your browser.
