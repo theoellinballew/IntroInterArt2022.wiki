@@ -6,3 +6,6 @@
 3. Now, start tweaking the example. Remember to save your work as you go! Change any number, color, or value; then run the code and see what happens. It doesn't matter if you have no idea what your change will do; in fact, I hope you will change things without knowing what will happen. Worst case, you break the code, but that's okay -- just undo your last few steps, and run it again. This project is meant to get you comfortable diving into code, and to dispel your fears of breaking it. Remember to experiment with everything, and push the code! 
 4. Remix at least 2-3 of the p5 examples. Make a list of 6 things you have changed in each one. 
 5. On Google classroom, include links to your 2-3 sketches, along with your lists of what you changed in each one. 
+
+###Reading
+Please review the works assigned last week (Lauren McCarthy and Stephanie Dinkins), which we will be discussing in class. 
