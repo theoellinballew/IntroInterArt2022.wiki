@@ -7,5 +7,5 @@
 4. Remix at least 2-3 of the p5 examples. Make a list of 6 things you have changed in each one. 
 5. On Google classroom, include links to your 2-3 sketches, along with your lists of what you changed in each one. 
 
-###Reading
+### Reading<br>
 Please review the works assigned last week (Lauren McCarthy and Stephanie Dinkins), which we will be discussing in class. 
