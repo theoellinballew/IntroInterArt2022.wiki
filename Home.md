@@ -104,9 +104,9 @@ Examples: [AR/VR] “Domestika” by Jacolby Satterwhite, “Man Mask” by Rach
 In-class: Museum field trip<br>
 Outside of class: Work on your finals
 
-[NOV 17]() <br>
+[NOV 17](https://github.com/theoellinballew/IntroInterArt2022/wiki/Prepping-your-finals) <br>
 Instead of mini-project: 3 ideas for your finals <br>
-Reading: One work of interactive/computational art that is inspiring to you (and ideally also informs your project)
+Reading: 3 works of interactive/computational art that are inspiring to you (and ideally also informs your project)
 
 NOV 24 NO CLASS
 
