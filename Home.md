@@ -87,7 +87,7 @@ Examples: [Interactive Art-Activism] “[Digital Resistance and Monkey-Wrenching
 Mini-project: 3 apps in p5.js (remixing) <br>
 Examples: [Interactive Installations] Moreshin Allayari, Sondra Perry, Lynne Hershman Leeson, American Artist<br>
 
-[OCT 20](https://github.com/theoellinballew/IntroInterArt2022/wiki/Collaborating-with-AI:-Language) <br>
+[OCT 20](https://github.com/theoellinballew/IntroInterArt2022/wiki/Poetic-AI-Collaboration) <br>
 Mini-project: Poetic AI Collaboration<br>
 Examples: [Poetic AI Collaboration] Allison Parrish, Lilian-Yvonne Bertram, Nick Montfort<br>
 
