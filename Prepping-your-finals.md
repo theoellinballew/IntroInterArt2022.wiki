@@ -9,4 +9,4 @@ Bring in 3 works of interactive art OR computational art that you find online an
 * https://theshed.org/
 
 ### Final Prep
-
+Bring in 3 ideas for your final. Each idea must be described in 200-400 words -- please check your word count! Don't worry about the quality of the writing or the formatting. DO worry about explaining specifics about what you will do, how you will do it, etc. -- get as specific as you can within the word count. 
