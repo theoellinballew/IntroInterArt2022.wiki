@@ -96,21 +96,17 @@ Mini-project: Microgame (Unity)<br>
 Examples: [Online video games - everyone on their own]<br>
 
 NOV 3 <br> 
-Lecture: Living with VR and AR
-Mini-project: Microgame 2 OR DIY electronics <br>
-Reading: [AR/VR] “Domestika” by Jacolby Satterwhite, “Man Mask” by Rachel Rossin, and "The Eternal Wave AR: Li Nova" by Cao Fei. 
-	Suggested readings: “On navigating the tension between physical and digital realms”
-interview with Rindon Johnson ** 
-[](https://github.com/theoellinballew/IntroInteractiveArt/wiki/Assignments-for-Mar-31) <br>
+Mini-project: Microgame 2<br>
+Examples: [AR/VR] “Domestika” by Jacolby Satterwhite, “Man Mask” by Rachel Rossin, and "The Eternal Wave AR: Li Nova" by Cao Fei. 
+	Suggested readings: “On navigating the tension between physical and digital realms” interview with Rindon Johnson  <br>
 
-NOV 10 <br> 
-Lecture: Interactive computational art IRL<br>
+[NOV 10](https://github.com/theoellinballew/IntroInterArt2022/wiki/Museum-trip) <br> 
 In-class: Museum field trip<br>
 Outside of class: Work on your finals
 
 NOV 17 <br>
-Progress report on finals <br>
-Reading: Three works of interactive/computational art that are inspiring to you
+Instead of mini-project: Progress report on finals <br>
+Reading: One work of interactive/computational art that is inspiring to you (and ideally also informs your project)
 
 NOV 24 NO CLASS
 
