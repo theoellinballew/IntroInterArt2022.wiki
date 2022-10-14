@@ -62,48 +62,36 @@ AUG 25 <br>
 Introductions
 
 SEPT 1<br>
-Lecture: History of Computation Pt.1 <br>
 In-class assignment: Binary poems
 
 SEPT 8<br>
-Lecture: History of Computation Pt. 2<br>
 **fill out [poll](https://docs.google.com/forms/d/e/1FAIpQLScZK70DH310yQ6nrva43u8npkbDF1Q9ZkRh5oJ90oPmuIAZ3Q/viewform?usp=sf_link)
 Mini-project: Website 1 (HTML/CSS) (using [this tutorial](https://theo.land/tutorial/one.html) )<br>
 Examples: [Earlier web art] “[Mouchette](http://mouchette.org/)” by Martine Neddam (1996) (CONTENT WARNING: suicide, sex; please feel free to skip if this is a trigger for you); “[My Boyfriend Came Back from the War](http://www.teleportacia.org/war/)” by Olia Lialina (1996); “[Shop Mandiberg](https://www.mandiberg.com/shop-mandiberg/)” by Micheal Mandiberg (2001) [note: please click on the "Shop Mandiberg" link to see the project itself, after reading the description]; "[Domestic Tension](https://wafaabilal.com/domestic-tension/)" by Wafaa Bilal (2007); and "[GeoGoo](https://geogoo.net/)" by JODI (2008).
-> Suggested Reading: pp 3-11 and 32 - 38 from Sadie Plant’s Zeros and Ones 
 
 SEPT 15<br>
-Lecture: Growing up Online, Web Art Growing Up<br>
 Mini-project: Website 2 (HTML/CSS) (using [this tutorial](https://theo.land/tutorial/two.html) )<br>
 Examples: [Later web art] “[Words of Guerrero](https://oral.pub/WordsofGuerrero/)” by Pablo Somonte Ruano (2018); "[The Poem that Crossed the Atlantic](http://winnipeg.mariamencia.com/poem/)" by María Mencía (2019); “[ThingThingThing](https://www.zzyw.org/thingthingthing/)” by zzyw (2019); “[i have too much to hide](https://www.canopycanopycanopy.com/contents/i-have-too-much-to-hide)” by Benjamin Krusling (2021)<br>
-> Suggested reading: “Elsewhere, After the Flood: Glitch Feminism and the Genesis of a Glitch Body Politic” by Legacy Russell; “The I in Internet” by Jia Tolentino; “Digital Resistance and Monkey-Wrenching” video and text by Grayson Earle; “Afro Cyber Resistance” video by Tabita Rezaire
 
 [SEPT 22](https://github.com/theoellinballew/IntroInterArt2022/wiki/Collaborating-with-AI-1) <br>
-Lecture: Cohabitating with AI 1: Algorithm Bias<br>
 Mini-project: Visual AI Collaboration (Dalle)<br>
-Examples: [AI Collaboration - less language] "Conversations with Bina48" by Stephanie Dinkins and "LAUREN" by Lauren McCarthy
-> Suggested readings: “Poor Meme, Rich Meme” by Aria Dean and Chapter 4 (pp. 59-80) of A People’s Guide to Artificial Intelligence by Mimi Onuoha and Mother Cyborg. Additional/optional: pp. 79 - 99 "Orienting Orientalism, or How to Map Cyberspace" by Wendy Hui Kyong Chun. 
+Examples: [Visual AI Collaboration] "Conversations with Bina48" by Stephanie Dinkins and "LAUREN" by Lauren McCarthy
 
 SEPT 29 NO CLASS - Classes follow Monday schedule. 
 
 [OCT 6](https://github.com/theoellinballew/IntroInterArt2022/wiki/p5-Sketches)<br>
-Lecture: Who Runs the Internet?<br>
 Mini-project: 3 apps in p5.js<br>
-Examples: [AI Collaboration - more language] "Our Arrival" by Allison Parrish and "Travesty Generatory" by Lilian-Yvonne Bertram<br>
-
-OCT 13<br>
-Lecture: What Does It Mean When We Interact with Art?<br>
-Mini-project: 3 apps in p5.js (remixing) <br>
 Examples: [Interactive Art-Activism] “[Digital Resistance and Monkey-Wrenching](https://pioneerworks.org/broadcast/grayson-earle-digital-disruption/)” video and text by Grayson Earle + “[Afro Cyber Resistance](https://vimeo.com/114353901)” video by Tabita Rezaire<br>
-Suggested readings: “The Authoritarian Trade-Off” by Jathan Sadowski and Tung Hui-Hu
 
-OCT 20 <br>
-Lecture: Cohabitating with AI 2: Robots’ Rights<br>
-Mini-project: Poetic AI Collaboration (Conversation with a bot)<br>
-Examples: [Interactive Installations] Moreshin Allayari, Lynne Hershman Leeson, Secret Garden by Stephanie Dinkins
+[OCT 13](https://github.com/theoellinballew/IntroInterArt2022/wiki/p5.js-(remix-peers'-code))<br>
+Mini-project: 3 apps in p5.js (remixing) <br>
+Examples: [Interactive Installations] Moreshin Allayari, Sondra Perry, Lynne Hershman Leeson, American Artist<br>
+
+[OCT 20](https://github.com/theoellinballew/IntroInterArt2022/wiki/Collaborating-with-AI:-Language) <br>
+Mini-project: Poetic AI Collaboration<br>
+Examples: [Poetic AI Collaboration] Allison Parrish, Lilian-Yvonne Bertram, Nick Montfort<br>
 
 OCT 27 <br>
-Lecture: Is a Game a Work of Art?<br>
 Mini-project: Microgame (Unity)<br>
 Examples: [Online video games - everyone on their own]<br>
 
