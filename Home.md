@@ -91,12 +91,12 @@ Examples: [Interactive Installations] Moreshin Allayari, Sondra Perry, Lynne Her
 Mini-project: Poetic AI Collaboration<br>
 Examples: [Poetic AI Collaboration] Allison Parrish, Lilian-Yvonne Bertram, Nick Montfort<br>
 
-OCT 27 <br>
+[OCT 27](https://github.com/theoellinballew/IntroInterArt2022/wiki/Video-games) <br>
 Mini-project: Microgame (Unity)<br>
 Examples: [Online video games - everyone on their own]<br>
 
-NOV 3 <br> 
-Mini-project: Microgame 2<br>
+[NOV 3](https://github.com/theoellinballew/IntroInterArt2022/wiki/AR-VR) <br> 
+Mini-project: Microgame 2 (Unity)<br>
 Examples: [AR/VR] “Domestika” by Jacolby Satterwhite, “Man Mask” by Rachel Rossin, and "The Eternal Wave AR: Li Nova" by Cao Fei. 
 	Suggested readings: “On navigating the tension between physical and digital realms” interview with Rindon Johnson  <br>
 
@@ -104,8 +104,8 @@ Examples: [AR/VR] “Domestika” by Jacolby Satterwhite, “Man Mask” by Rach
 In-class: Museum field trip<br>
 Outside of class: Work on your finals
 
-NOV 17 <br>
-Instead of mini-project: Progress report on finals <br>
+[NOV 17]() <br>
+Instead of mini-project: 3 ideas for your finals <br>
 Reading: One work of interactive/computational art that is inspiring to you (and ideally also informs your project)
 
 NOV 24 NO CLASS
