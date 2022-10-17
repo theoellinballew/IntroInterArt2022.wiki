@@ -6,7 +6,7 @@
 ### Mini-Project
 This week, you'll make some AI collaboration texts! You'll use Tracery, and the computer will plug in random items from lists you make into structures you make -- kind of like a MadLib. 
 
-First, open [Tracery](brightspiral.com/tracery/) in one tab and click "JSON" to see the code. Then, read through [this tutorial](http://www.crystalcodepalace.com/traceryTut.html). Choose a paragraph from any text you like (a novel, an article, etc.) that's at least a hundred words long. Then, choose at least 10 parts of that paragraph that you'd like to be randomized, replaced by one of several options from lists you make. You might choose a single word, or a couple sentences! 
+First, open [Tracery](https://www.brightspiral.com/tracery/) in one tab and click "JSON" to see the code. Then, read through [this tutorial](http://www.crystalcodepalace.com/traceryTut.html). Choose a paragraph from any text you like (a novel, an article, etc.) that's at least a hundred words long. Then, choose at least 10 parts of that paragraph that you'd like to be randomized, replaced by one of several options from lists you make. You might choose a single word, or a couple sentences! 
 
 Some ideas for coming up with the words for your lists (if you're having trouble): 
 1. [Reverse-image search](https://images.google.com/) an image you made in ArtBreeder (click camera icon and drag your image into the search bar). Look at the texts that come up from this search! 
