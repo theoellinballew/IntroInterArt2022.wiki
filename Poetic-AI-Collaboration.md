@@ -12,3 +12,5 @@ Some ideas for coming up with the words for your lists (if you're having trouble
 1. [Reverse-image search](https://images.google.com/) an image you made in ArtBreeder (click camera icon and drag your image into the search bar). Look at the texts that come up from this search! 
 2. Take any book in your house, open it to a random page, close your eyes, and put your finger down somewhere. There's your word!
 3. Similarly: scroll back through a text conversation with a friend and stop randomly -- use some of those words!
+
+To turn in this project, please attach a document with your code and three samples of outputs that you especially enjoyed. 
