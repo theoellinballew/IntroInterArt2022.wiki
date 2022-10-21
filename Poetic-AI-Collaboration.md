@@ -1,3 +1,5 @@
+** update for next time: maybe switch to something where they are actually training an AI; if sticking with tracery, do not use these instructions
+
 ### Examples
 * watch this [talk by Allison Parrish](https://vimeo.com/showcase/9065314/video/656049530)
 * play with [Sea and Spar Between](https://nickm.com/montfort_strickland/sea_and_spar_between/) by Nick Montfort and Stephanie Strickland (be sure to click on "how to read" on the bottom of the page at some point -- maybe after playing a bit)
