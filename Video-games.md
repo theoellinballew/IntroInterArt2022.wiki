@@ -10,8 +10,7 @@ Please also bring in 3-6 screenshots of the game, so that we can get a sense of 
 
 First, you may want to close out most apps on your computer. Unity is extremely heavy so, depending on your computer, it could take a long time to load if you've also got a lot of other stuff open. 
 
-Go to https://unity.com/solutions/vr, click "Get Started," click "Individual," and then "Student" or "Person" (one of the free options). Click on the correct download for your computer, and follow the prompts. Open Unity Hub, and follow the prompts there, signing in and choosing a microgame. 
+Go to https://unity.com/solutions/vr, click "Get Started," click "Individual," and then "Student" or "Person" (one of the free options). Click on the correct download for your computer, and follow the prompts. Open Unity Hub, and follow the prompts there, signing in and choosing a microgame. On the right, you'll see a bar of tutorials. Go through them, and edit as you go, making the game your own! As you work through these, you can click on the question marks for more information. Note that, while you're in the tutorials, the interface will not have full functionality; they only want you to do the step that you are on. Be daring with your changes! What you turn in should be radically distinct from the original microgame. 
 
-On the right, you'll see a bar of tutorials. Go through them, and edit as you go, making the game your own! As you work through these, you can click on the question marks for more information. Also, note that, while you're in the tutorials, the interface may not have full functionality; they only want you to do the step that you are on. Don't do the final tutorial till you're happy with your game; but make sure you allow yourself about an hour, since it'll take time to upload.
+IMPORTANT: Don't do the final tutorial (publishing the game) till you're happy with your game; but make sure you allow yourself about an hour before class, since it'll take time to upload. Upload the link to your final WebGL build. 
 
-Be daring with your changes! What you turn in should be radically distinct from the original microgame. 
