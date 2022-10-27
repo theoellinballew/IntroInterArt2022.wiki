@@ -4,6 +4,3 @@
 
 ### Mini-project
 Make a second microgame in Unity -- or build out your last one!
-
-
-Please also decide whether you would rather do your final critique on Dec 1 or Dec 8! 
