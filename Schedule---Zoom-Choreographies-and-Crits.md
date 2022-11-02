@@ -1,3 +1,21 @@
+Final crits: <br>
+Dec 1:
+Wendoly 
+Fabian 
+Samra 
+Adrian 
+Matthew
+Zamari
+Nicholas
+
+Dec 8:
+Orchid 
+Wilson 
+Liam
+Elijah
+Janaiya
+Qing
+
 Crits: <br>
 Sept 15 [Website 2]:                  Samra, Wilson, Adrian <br>
 Sept 22 [Visual AI collaboration]:    Liam, Wendoly, Fabian, Nicholas, Orchid<br>
