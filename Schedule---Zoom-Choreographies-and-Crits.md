@@ -35,6 +35,6 @@ Oct 13: Nico, Matthew<br>
 Oct 20: Liam<br>
 Oct 27: Wendoly, Fabian<br>
 Nov 3: Adrian<br>
-Nov 10: Orchid, Qing<br>
-Nov 17: Nicholas
+Nov 10: [NA; museum]<br>
+Nov 17: Orchid, Qing, Nicholas
 
